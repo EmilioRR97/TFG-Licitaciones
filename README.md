@@ -16,6 +16,10 @@ Plataforma web desarrollada como TFG para gestionar licitaciones públicas en el
 - Node.js 18 o superior
 - PostgreSQL
 
+## Demostración en Directo de la aplicación (video)
+
+[Video en Youtube](https://youtu.be/mXrfo_pw3VI)
+
 ## Cómo arrancar el proyecto
 
 **1. Base de datos**
@@ -77,3 +81,4 @@ Todos tienen la contraseña `Prueba1234!`
 | ana@motorsur.com | cliente | Grupo Motor Sur S.A. |
 | tomas@medcars.com | cliente | Mediterráneo Cars S.L. |
 | cliente@licicar.com | cliente | Licicar S.L. |
+
